@@ -6,7 +6,7 @@ World of Warcraft addons made by [Nymalt Produksjon](https://nymalt.no), for **W
 
 | Addon | What it does |
 |---|---|
-| [**Dungeon Prep**](https://github.com/nymalt-wow/DungeonPrep) | Gathers every quest and pre-quest for the dungeons you choose, with a step-by-step guide, its own arrow and travel help, so you are ready before you go in. |
+| [**Dungeon Ready**](https://github.com/nymalt-wow/DungeonReady) | Gathers every quest and pre-quest for the dungeons you choose, with a step-by-step guide, its own arrow and travel help, so you are ready before you go in. |
 
 ## Get them
 
