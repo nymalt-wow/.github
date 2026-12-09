@@ -1,12 +1,12 @@
 <p align="center"><img src="banner.png" alt="Nymalt Produksjon – World of Warcraft addons" width="640"></p>
 
-World of Warcraft addons made by [Nymalt Produksjon](https://nymalt.no), for **WoW: Forever**.
+World of Warcraft addons made by [Nymalt Produksjon](https://nymalt.no/en/addons/), for **WoW: Forever**.
 
 ## Addons
 
 | Addon | What it does |
 |---|---|
-| [**Dungeon Ready**](https://github.com/nymalt-wow/DungeonReady) | Gathers every quest and pre-quest for the dungeons you choose, with a step-by-step guide, its own arrow and travel help, so you are ready before you go in. |
+| [**Dungeon Ready**](https://github.com/nymalt-wow/DungeonReady) ([about](https://nymalt.no/en/addons/dungeon-ready/)) | Gathers every quest and pre-quest for the dungeons you choose, with a step-by-step guide, its own arrow and travel help, so you are ready before you go in. |
 
 ## Get them
 
